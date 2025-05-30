@@ -1,4 +1,4 @@
-# AraLLama
+# AraLLaMa
 # Second Language (Arabic) Acquisition of LLMs via Progressive Vocabulary Expansion
 
 # ✨ Latest News
@@ -6,14 +6,14 @@
 
 # ⚡ Introduction
 
-Welcome to the AraLlama (AceGPT-V1.5) repository!
+Welcome to the AraLLaMa (AceGPT-V1.5) repository!
 
-AraLlama (AceGPT-V1.5) has achieved top performance among open-source Arabic language models, excelling in benchmark tests such as `Arabic MMLU`, `EXAMS`, `Arabic Cultural & Value Alignment(ACVA)`, `BoolQ` and `ARC-C`.
+AraLLaMa (AceGPT-V1.5) has achieved top performance among open-source Arabic language models, excelling in benchmark tests such as `Arabic MMLU`, `EXAMS`, `Arabic Cultural & Value Alignment(ACVA)`, `BoolQ` and `ARC-C`.
 
 
 
 # 💭 Overview
-This paper addresses the critical need for democratizing large language models (LLM) in the Arab world, a region that has seen slower progress in developing models comparable to state-of-the-art offerings like GPT-4 or ChatGPT 3.5, due to a predominant focus on mainstream languages (e.g., English and Chinese). One practical objective for Arabic LLMs is to utilize Arabic-specific vocabulary in the tokenizer to accelerate decoding. However, using a different vocabulary often leads to degradation of the model's learned knowledge, since many words become out-of-vocabulary (OOV) at the beginning of training. Inspired by the vocabulary learning during Second Language (Arabic) Acquisition for humans, the released AraLlama (AceGPT-V1.5) employs progressive vocabulary expansion, which is implemented by a modified BPE algorithm that progressively extends the Arabic subwords in its dynamic vocabulary during training, thereby balancing the OOV ratio at every stage.  The ablation study demonstrated the effectiveness of Progressive Vocabulary Expansion. Moreover, AraLlama (AceGPT-V1.5) achieves decent performance comparable to the best Arabic LLMs across a variety of Arabic benchmarks.
+This paper addresses the critical need for democratizing large language models (LLM) in the Arab world, a region that has seen slower progress in developing models comparable to state-of-the-art offerings like GPT-4 or ChatGPT 3.5, due to a predominant focus on mainstream languages (e.g., English and Chinese). One practical objective for Arabic LLMs is to utilize Arabic-specific vocabulary in the tokenizer to accelerate decoding. However, using a different vocabulary often leads to degradation of the model's learned knowledge, since many words become out-of-vocabulary (OOV) at the beginning of training. Inspired by the vocabulary learning during Second Language (Arabic) Acquisition for humans, the released AraLLaMa (AceGPT-V1.5) employs progressive vocabulary expansion, which is implemented by a modified BPE algorithm that progressively extends the Arabic subwords in its dynamic vocabulary during training, thereby balancing the OOV ratio at every stage.  The ablation study demonstrated the effectiveness of Progressive Vocabulary Expansion. Moreover, AraLLaMa (AceGPT-V1.5) achieves decent performance comparable to the best Arabic LLMs across a variety of Arabic benchmarks.
 
 
 
@@ -22,10 +22,10 @@ This paper addresses the critical need for democratizing large language models (
 ## Model Access
 | Model                | Backbone      | Link                                                                          |
 |----------------------|---------------|-------------------------------------------------------------------------------|
-| AraLlama (AceGPT-V1.5)-7B | LlaMA2-7B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-7B) |
-| AraLlama (AceGPT-V1.5)-7B-Chat | AraLlama (AceGPT-V1.5)-7B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-7B-Chat) |
-| AraLlama (AceGPT-V1.5)-13B | LlaMA2-13B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-13B) |
-| AraLlama (AceGPT-V1.5)-13B-Chat | AraLlama (AceGPT-V1.5)-13B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-13B-Chat) |
+| AraLLaMa (AceGPT-V1.5)-7B | LlaMA2-7B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-7B) |
+| AraLLaMa (AceGPT-V1.5)-7B-Chat | AraLLaMa (AceGPT-V1.5)-7B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-7B-Chat) |
+| AraLLaMa (AceGPT-V1.5)-13B | LlaMA2-13B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-13B) |
+| AraLLaMa (AceGPT-V1.5)-13B-Chat | AraLLaMa (AceGPT-V1.5)-13B | [Model_Weigths](https://huggingface.co/FreedomIntelligence/AceGPT-v1.5-13B-Chat) |
 
 
 
